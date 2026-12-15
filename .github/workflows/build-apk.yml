@@ -30,7 +30,7 @@ jobs:
           cp /tmp/mycodes/video_editor.dart lib/video_editor.dart
       - name: Désactiver Lint
         run: |
-          sed -i 's/android {/android {\n    lint {\n        checkReleaseBuilds false\n        abortOnError false\n    }/' android/app/build.gradle
+          sed -i 's/android {/android {\n    lint {\n        checkReleaseBuilds = false\n        abortOnError = false\n    }/' android/app/build.gradle.kts
       - run: flutter pub get
       - run: flutter build apk --release
       - uses: actions/upload-artifact@v4
