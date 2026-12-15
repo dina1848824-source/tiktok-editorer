@@ -1,0 +1,19 @@
+name: tiktok_editor
+description: TikTok video editor with AI recommendations
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  image_picker: ^1.1.2
+  path_provider: ^2.1.4
+  ffmpeg_kit_flutter: ^6.0.3
+  video_player: ^2.9.1
+
+flutter:
+  uses-material-design: true
