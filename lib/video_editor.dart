@@ -1,5 +1,6 @@
 import 'package:image_picker/image_picker.dart';
 import 'package:ffmpeg_kit_flutter_new/ffmpeg_kit.dart';
+import 'package:ffmpeg_kit_flutter_new/return_code.dart';
 import 'package:path_provider/path_provider.dart';
 import 'ai_service.dart';
 
@@ -38,7 +39,7 @@ class VideoEditor {
 
     final session = await FFmpegKit.execute(cmd);
     final rc = await session.getReturnCode();
-    if (rc?.isSuccess() ?? false) {
+    if (ReturnCode.isSuccess(rc)) {
       return outputPath;
     } else {
       throw Exception('FFmpeg échoué');
