@@ -18,7 +18,7 @@ class MontagePlan {
 class AiService {
   // Clé gratuite Zhipu AI — à remplacer par la vôtre
   // Inscription gratuite : https://open.bigmodel.cn
-  static const String _apiKey = 'VOTRE_CLE_ZHIPU_ICI';
+  static const String _apiKey = '1824d6d55d6c4720b600a7a5440cf1be';
   static const String _url = 'https://open.bigmodel.cn/api/paas/v4/chat/completions';
 
   static Future<MontagePlan> analyzeVideo(String videoPath) async {
